@@ -31,7 +31,7 @@ jobs:
           cache: true
 
       - name: Install Jaspr CLI
-        run: dart pub global activate jaspr_cli 0.22.1
+        run: dart pub global activate jaspr_cli 0.24.0-beta.3
 
       - name: Resolve dependencies
         run: dart pub get

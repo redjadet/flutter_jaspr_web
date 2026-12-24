@@ -25,9 +25,18 @@ import 'package:flutter_jaspr_web/pages/home.dart' deferred as _home;
 ///   runApp(...);
 /// }
 /// ```
-ClientOptions get defaultClientOptions => ClientOptions(
-  clients: {
-    'about': ClientLoader((p) => _about.About(), loader: _about.loadLibrary),
-    'home': ClientLoader((p) => _home.Home(), loader: _home.loadLibrary),
-  },
-);
+ClientOptions get defaultClientOptions => ClientOptions(clients: _$clients);
+
+// A top-level function, so hot reload picks up added or removed clients.
+Map<String, ClientLoader> _$clients() => {
+  'about': ClientLoader(
+    (p) => _about.About(),
+    loader: _about.loadLibrary,
+    libraryId: kDebugMode ? 'package:flutter_jaspr_web/pages/about.dart' : null,
+  ),
+  'home': ClientLoader(
+    (p) => _home.Home(),
+    loader: _home.loadLibrary,
+    libraryId: kDebugMode ? 'package:flutter_jaspr_web/pages/home.dart' : null,
+  ),
+};

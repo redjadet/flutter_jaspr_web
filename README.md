@@ -16,12 +16,12 @@ A small [Jaspr](https://jaspr.site) static site that shows how a Flutter-like Da
 
 ## Requirements
 
-- [Dart SDK](https://dart.dev/get-dart) `^3.10.0`
+- [Dart SDK](https://dart.dev/get-dart) `^3.13.0` (current Flutter stable ships Dart 3.14.x)
 - [Flutter](https://flutter.dev) (stable) — required by this project’s `jaspr.flutter: plugins` config
 - Jaspr CLI matching the package version:
 
 ```bash
-dart pub global activate jaspr_cli 0.22.1
+dart pub global activate jaspr_cli 0.24.0-beta.3
 ```
 
 Ensure `~/.pub-cache/bin` is on your `PATH`.
