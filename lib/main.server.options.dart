@@ -34,9 +34,9 @@ ServerOptions get defaultServerOptions => ServerOptions(
     _home.Home: ClientTarget<_home.Home>('home'),
   },
   styles: () => [
+    ..._app.App.styles,
     ..._counter.CounterState.styles,
     ..._header.Header.styles,
     ..._about.About.styles,
-    ..._app.App.styles,
   ],
 );
